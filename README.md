@@ -39,7 +39,7 @@ toutatis -i instagramID -s instagramsessionid
 ## 📈 Example
 
 ```
-Informations about     : xxxusernamexxx
+Informations about     : Isabel09_cam
 Full Name              : xxxusernamesxx | userID : 123456789
 Verified               : False | Is buisness Account : False
 Is private Account     : False
