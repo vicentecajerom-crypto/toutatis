@@ -29,15 +29,15 @@ python3 setup.py install
 ```
 toutatis -u username -s instagramsessionid
 ```
-
+Isabel09_cam
 ### Find information from an Instagram ID
-
+Isabel09_cam
 ```
 toutatis -i instagramID -s instagramsessionid
 ```
-
+Isabel09_cam
 ## 📈 Example
-
+Isabel09_cam
 ```
 Informations about     : xxxusernamexxx
 Full Name              : xxxusernamesxx | userID : 123456789
